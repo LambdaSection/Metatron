@@ -1,6 +1,6 @@
-# Documentation â€” Metatron-clean
+# Documentation — Metatron-clean
 
-Index gÃ©nÃ©rÃ© et maintenu par Kuro (`docs_autosync.py`). Ajoutez vos pages dans `docs/` : elles apparaissent ici automatiquement.
+Index généré et maintenu par Kuro (`docs_autosync.py`). Ajoutez vos pages dans `docs/` : elles apparaissent ici automatiquement.
 
 <!-- kuro-docs:start -->
 ## Documentation index — auto-synced
