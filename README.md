@@ -104,14 +104,14 @@ is still available: `metatron gen`.
 See [LICENSE](LICENSE).
 
 <!-- kuro-docs:start -->
-## Project snapshot â€” auto-synced
+## Project snapshot — auto-synced
 
 - **Description** : AI Code Debugger & Analyzer - static rules, sandboxed execution, LLM review, interactive learning tutor and error map for your codebases
 - **Version** : `2.0.0` (`package.json`)
 - **Stack** : Projet
 - **Commandes** : `npm test`
-- **Docs** : [docs/README.md](docs/README.md) Â· [CHANGELOG.md](CHANGELOG.md)
-- **DerniÃ¨re release** : aucun tag pour l'instant
+- **Docs** : [docs/README.md](docs/README.md) · [CHANGELOG.md](CHANGELOG.md)
+- **Dernière release** : aucun tag pour l'instant
 - **Dernier changement** : chore(rules): sync compliance + manifest [kuro sync-rules] (2026-10-04)
 
 <!-- kuro-docs:end -->
